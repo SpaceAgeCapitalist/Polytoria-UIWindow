@@ -123,6 +123,7 @@ local meta = {
 			
 			if(i == "HeaderColor") then
 				self.GUI.UIView.Header.Color = v
+				self.GUI.UIView.Sizer.Color = v
 				return
 			end
 			
